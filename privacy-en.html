@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TimeRadar Privacy Policy</title>
+    <meta name="description" content="Privacy Policy for TimeRadar Chrome extension." />
+    <link rel="stylesheet" href="./site.css" />
+  </head>
+  <body class="privacy-page">
+    <header class="site-header">
+      <div class="container topbar">
+        <a href="./index-en.html" class="brand">
+          <img src="./assets/icon128.png" alt="TimeRadar icon" />
+          <span>TimeRadar</span>
+        </a>
+        <div class="topbar-right">
+          <nav class="nav">
+            <a href="./index-en.html">Top page</a>
+            <a href="./features-en.html">Features</a>
+            <a href="./usage-en.html">How to use</a>
+            <a href="./trust-en.html">Why users trust it</a>
+            <a href="./privacy-en.html">Privacy Policy</a>
+          </nav>
+          <div class="lang-switch" aria-label="language switch">
+            <a href="./privacy.html" lang="ja">日本語</a>
+            <a class="active" href="./privacy-en.html" lang="en">EN</a>
+            <a href="./privacy-es.html" lang="es">ES</a>
+            <a href="./privacy-pt.html" lang="pt">PT</a>
+            <a href="./privacy-de.html" lang="de">DE</a>
+            <a href="./privacy-fr.html" lang="fr">FR</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <article class="hero-main">
+          <p class="eyebrow">PRIVACY POLICY</p>
+          <h1>TimeRadar Privacy Policy</h1>
+          <p class="hero-lead">
+            This policy explains how the Chrome extension “TimeRadar” handles data.
+          </p>
+          <div class="chips">
+            <span class="chip">Last updated: 2026-03-10</span>
+            <span class="chip">Scope: TimeRadar Chrome Extension</span>
+          </div>
+        </article>
+      </section>
+
+      <section class="section privacy-layout">
+        <aside class="toc" id="toc">
+          <h2>Contents</h2>
+          <ol>
+            <li><a href="#sec-1">1. Data we collect</a></li>
+            <li><a href="#sec-2">2. Why we use data</a></li>
+            <li><a href="#sec-3">3. Storage and retention</a></li>
+            <li><a href="#sec-4">4. Third-party sharing and transfer</a></li>
+            <li><a href="#sec-5">5. Permission usage</a></li>
+            <li><a href="#sec-6">6. User choices and controls</a></li>
+            <li><a href="#sec-7">7. Policy updates</a></li>
+            <li><a href="#sec-8">8. Contact</a></li>
+          </ol>
+        </aside>
+
+        <div class="policy-content">
+          <section id="sec-1" class="card policy-section">
+            <h2>1. Data we collect</h2>
+                      <ul class="legal-list">
+              <li>
+                <strong>Settings data</strong><br />
+                Tracked sites, subdomain-inclusion setting, display mode (always show / show 15 seconds every 10 minutes / hidden), display content (usage time / time left to target / time left to limit), target minutes, limit minutes, language setting, total-across-sites or per-site display setting, counting mode (active only / open tab), YouTube background-playback counting setting, continuous-use warning on/off and threshold, late-night warning on/off and start time, daily snooze permission, and app mode (managed / measure only).
+              </li>
+              <li>
+                <strong>Usage-time data</strong><br />
+                Per-day per-site seconds, per-day total usage time, history statistics, daily records, data for 7-day/30-day charts, weekly ranking and previous-week comparison data, aggregated values for forecast display, and metrics used for warning and limit-over checks.
+              </li>
+              <li>
+                <strong>Browsing data needed for matching</strong><br />
+                Current page URL, hostname extracted from the URL, tab information used to determine the active tab, page visibility and focus state, and playback state used to determine YouTube background playback.
+              </li>
+              <li>
+                <strong>Backup data (optional)</strong><br />
+                JSON data only when the user explicitly runs export/import.
+              </li>
+            </ul>
+          </section>
+
+          <section id="sec-2" class="card policy-section">
+            <h2>2. Why we use data</h2>
+            <ul class="legal-list">
+              <li>To measure and display usage time per site or in total.</li>
+              <li>To show warnings and enforce site limits when configured.</li>
+              <li>To provide history, ranking, graphs, and prediction views.</li>
+              <li>To save settings and restore data by user request.</li>
+            </ul>
+          </section>
+
+          <section id="sec-3" class="card policy-section">
+            <h2>3. Storage and retention</h2>
+            <p>
+              TimeRadar primarily stores settings and usage data in local browser storage
+              (<code>chrome.storage.local</code>) on the user’s device. Some short-lived runtime state may also be stored temporarily in
+              <code>chrome.storage.session</code>. Usage history retention can be set in settings to Keep all, 90 days, 180 days, or 365 days. If the extension is removed, local data is typically removed as well.
+            </p>
+          </section>
+
+          <section id="sec-4" class="card policy-section">
+            <h2>4. Third-party sharing and transfer</h2>
+            <ul class="legal-list">
+              <li>TimeRadar does not sell usage data.</li>
+              <li>TimeRadar does not send unnecessary data to external services.</li>
+              <li>Data may be disclosed only when legally required.</li>
+            </ul>
+          </section>
+
+          <section id="sec-5" class="card policy-section">
+            <h2>5. Permission usage</h2>
+            <ul class="legal-list">
+              <li>Data storage (<span class="mono">storage</span>): Save settings, usage history, snooze settings, and similar local data</li>
+              <li>Current tab check (<span class="mono">tabs</span>): Resolve active tab and target matching</li>
+              <li>On-page display control (<span class="mono">scripting</span>): Inject runtime scripts on approved pages</li>
+              <li>Default site access (<span class="mono">host_permissions</span>): Run the extension on youtube.com and x.com</li>
+              <li>Runtime access for added sites (<span class="mono">optional_host_permissions</span>): Request access only when the user adds another site</li>
+            </ul>
+          </section>
+
+          <section id="sec-6" class="card policy-section">
+            <h2>6. User choices and controls</h2>
+            <ul class="legal-list">
+              <li>Add/remove tracked websites</li>
+              <li>Edit limits, targets, modes, and language settings</li>
+              <li>Export/import backup JSON</li>
+              <li>Stop using extension at any time by uninstalling it</li>
+            </ul>
+          </section>
+
+          <section id="sec-7" class="card policy-section">
+            <h2>7. Policy updates</h2>
+            <p>
+              This policy may be updated due to feature changes or legal requirements. Significant changes will be reflected on this page and/or store listing information.
+            </p>
+          </section>
+
+          <section id="sec-8" class="card policy-section">
+            <h2>8. Contact</h2>
+            <p>
+              Please use the contact information listed in the Chrome Web Store listing.
+            </p>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© TimeRadar</p>
+      </div>
+    </footer>
+  </body>
+</html>

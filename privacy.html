@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TimeRadar プライバシーポリシー</title>
+    <meta name="description" content="TimeRadar Chrome拡張機能のプライバシーポリシー" />
+    <link rel="stylesheet" href="./site.css" />
+  </head>
+  <body class="privacy-page">
+    <header class="site-header">
+      <div class="container topbar">
+        <a href="./index.html" class="brand">
+          <img src="./assets/icon128.png" alt="TimeRadar icon" />
+          <span>TimeRadar</span>
+        </a>
+        <div class="topbar-right">
+          <nav class="nav">
+            <a href="./index.html">トップページ</a>
+            <a href="./features.html">機能</a>
+            <a href="./usage.html">使い方</a>
+            <a href="./trust.html">安心して使える理由</a>
+            <a href="./privacy.html">プライバシーポリシー</a>
+          </nav>
+          <div class="lang-switch" aria-label="language switch">
+            <a class="active" href="./privacy.html" lang="ja">日本語</a>
+            <a href="./privacy-en.html" lang="en">EN</a>
+            <a href="./privacy-es.html" lang="es">ES</a>
+            <a href="./privacy-pt.html" lang="pt">PT</a>
+            <a href="./privacy-de.html" lang="de">DE</a>
+            <a href="./privacy-fr.html" lang="fr">FR</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <article class="hero-main">
+          <p class="eyebrow">PRIVACY POLICY</p>
+          <h1>TimeRadar プライバシーポリシー</h1>
+          <p class="hero-lead">
+            本ポリシーは、Chrome拡張機能「TimeRadar」（以下「本拡張機能」）におけるデータの取り扱いを定めるものです。
+          </p>
+          <div class="chips">
+            <span class="chip">最終更新日: 2026-03-10</span>
+            <span class="chip">適用対象: Chrome拡張 TimeRadar</span>
+          </div>
+        </article>
+      </section>
+
+      <section class="section privacy-layout">
+        <aside class="toc" id="toc">
+          <h2>目次</h2>
+          <ol>
+            <li><a href="#sec-1">1. 取得する情報</a></li>
+            <li><a href="#sec-2">2. 利用目的</a></li>
+            <li><a href="#sec-3">3. 保存先・保持期間</a></li>
+            <li><a href="#sec-4">4. 第三者提供・外部送信</a></li>
+            <li><a href="#sec-5">5. 権限の利用目的</a></li>
+            <li><a href="#sec-6">6. ユーザーによる制御</a></li>
+            <li><a href="#sec-7">7. 改定</a></li>
+            <li><a href="#sec-8">8. お問い合わせ</a></li>
+          </ol>
+        </aside>
+
+        <div class="policy-content">
+          <section id="sec-1" class="card policy-section">
+            <h2>1. 取得する情報</h2>
+                      <ul class="legal-list">
+              <li>
+                <strong>設定情報</strong><br />
+                計測対象サイト、サブドメインを含める設定、表示モード（常時表示・10分ごとに15秒表示・非表示）、表示内容（利用時間・目安まで残り・上限まで残り）、目安時間、上限時間、言語設定、全サイト合計表示/サイト別表示の設定、計測方式（使用中のみ/開いている間）、YouTubeバックグラウンド再生を計測に含める設定、連続利用警告の有効/無効としきい値、深夜利用警告の有効/無効と開始時刻、当日スヌーズ許可設定、アプリモード（管理モード/計測のみ）。
+              </li>
+              <li>
+                <strong>利用時間情報</strong><br />
+                日付ごとのサイト別利用秒数、日付ごとの合計利用時間、履歴統計、日別一覧、7日/30日グラフ表示用データ、週次ランキングおよび先週比較データ、予測表示に必要な集計値、上限超過と警告判定に必要な計測値。
+              </li>
+              <li>
+                <strong>対象判定に必要な閲覧情報</strong><br />
+                現在のページURL、URLから抽出したホスト名、アクティブタブ判定に必要なタブ情報、ページの表示状態とフォーカス状態、YouTubeバックグラウンド再生判定に必要な再生状態。
+              </li>
+              <li>
+                <strong>バックアップデータ（任意）</strong><br />
+                ユーザーが明示的に実行したエクスポート/インポート時のJSONデータ。
+              </li>
+            </ul>
+          </section>
+
+          <section id="sec-2" class="card policy-section">
+            <h2>2. 利用目的</h2>
+            <ul class="legal-list">
+              <li>サイトごとの利用時間計測と表示</li>
+              <li>目安時間・上限時間に基づく通知と制御（上限超過時のブロック）</li>
+              <li>履歴表示、ランキング表示、利用予測等の分析表示</li>
+              <li>設定保存、データ復元（エクスポート/インポート）</li>
+            </ul>
+          </section>
+
+          <section id="sec-3" class="card policy-section">
+            <h2>3. 保存先・保持期間</h2>
+            <p>
+              本拡張機能の設定および利用時間データは、主にユーザー端末内の
+              <code>chrome.storage.local</code> に保存されます。短時間の動作状態の一部は
+              <code>chrome.storage.session</code> に一時保存される場合があります。利用履歴は、詳細設定で
+              「すべて保持 / 90日 / 180日 / 365日」から保持期間を選択できます。拡張機能を削除した場合、通常これらのローカルデータは削除されます。
+            </p>
+          </section>
+
+          <section id="sec-4" class="card policy-section">
+            <h2>4. 第三者提供・外部送信</h2>
+            <ul class="legal-list">
+              <li>本拡張機能は、ユーザーの利用時間データを第三者へ販売・提供しません。</li>
+              <li>本拡張機能は、機能提供に不要な外部送信を行いません。</li>
+              <li>法令に基づく要請等、正当な理由がある場合を除き、ユーザーデータを第三者に開示しません。</li>
+            </ul>
+          </section>
+
+          <section id="sec-5" class="card policy-section">
+            <h2>5. 権限の利用目的</h2>
+            <ul class="legal-list">
+              <li>データ保存（<span class="mono">storage</span>）: 設定、利用履歴、スヌーズ設定などの保存</li>
+              <li>現在のタブ確認（<span class="mono">tabs</span>）: 現在タブ情報の取得と対象判定</li>
+              <li>ページ上での表示制御（<span class="mono">scripting</span>）: 対象サイトへの表示/制御処理の実行</li>
+              <li>既定サイトへのアクセス許可（<span class="mono">host_permissions</span>）: youtube.com と x.com 上で機能を動作させるため</li>
+              <li>追加サイトの実行時許可（<span class="mono">optional_host_permissions</span>）: ユーザーが追加したサイトに対してのみ、その場で許可を求めるため</li>
+            </ul>
+          </section>
+
+          <section id="sec-6" class="card policy-section">
+            <h2>6. ユーザーによる制御</h2>
+            <ul class="legal-list">
+              <li>計測対象サイトの追加・削除</li>
+              <li>上限/目安時間・モード・言語など設定の変更</li>
+              <li>データのエクスポート/インポート</li>
+              <li>拡張機能の削除によるデータ利用停止</li>
+            </ul>
+          </section>
+
+          <section id="sec-7" class="card policy-section">
+            <h2>7. 改定</h2>
+            <p>
+              本ポリシーは、法令改正や機能変更に応じて改定される場合があります。重要な変更がある場合は、公開ページおよびストア掲載情報で告知します。
+            </p>
+          </section>
+
+          <section id="sec-8" class="card policy-section">
+            <h2>8. お問い合わせ</h2>
+            <p>
+              お問い合わせ窓口（メールアドレス等）は、Chrome Web Store の掲載情報に記載の連絡先をご利用ください。
+            </p>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© TimeRadar</p>
+      </div>
+    </footer>
+  </body>
+</html>

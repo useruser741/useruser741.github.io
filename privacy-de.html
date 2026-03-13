@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Datenschutzrichtlinie von TimeRadar</title>
+    <meta name="description" content="Datenschutzrichtlinie der Chrome-Erweiterung TimeRadar." />
+    <link rel="stylesheet" href="./site.css" />
+  </head>
+  <body class="privacy-page">
+    <header class="site-header">
+      <div class="container topbar">
+        <a href="./index-de.html" class="brand">
+          <img src="./assets/icon128.png" alt="TimeRadar-Symbol" />
+          <span>TimeRadar</span>
+        </a>
+        <div class="topbar-right">
+          <nav class="nav">
+            <a href="./index-de.html">Startseite</a>
+            <a href="./features-de.html">Funktionen</a>
+            <a href="./usage-de.html">Anleitung</a>
+            <a href="./trust-de.html">Warum vertrauenswürdig</a>
+            <a href="./privacy-de.html">Datenschutz</a>
+          </nav>
+          <div class="lang-switch" aria-label="language switch">
+            <a href="./privacy.html" lang="ja">日本語</a>
+            <a href="./privacy-en.html" lang="en">EN</a>
+            <a href="./privacy-es.html" lang="es">ES</a>
+            <a href="./privacy-pt.html" lang="pt">PT</a>
+            <a class="active" href="./privacy-de.html" lang="de">DE</a>
+            <a href="./privacy-fr.html" lang="fr">FR</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <article class="hero-main">
+          <p class="eyebrow">PRIVACY POLICY</p>
+          <h1>Datenschutzrichtlinie von TimeRadar</h1>
+          <p class="hero-lead">Diese Richtlinie erklärt, wie die Chrome-Erweiterung "TimeRadar" Daten verarbeitet.</p>
+          <div class="chips">
+            <span class="chip">Letzte Aktualisierung: 2026-03-10</span>
+            <span class="chip">Geltungsbereich: Chrome-Erweiterung TimeRadar</span>
+          </div>
+        </article>
+      </section>
+
+      <section class="section privacy-layout">
+        <aside class="toc" id="toc">
+          <h2>Inhalt</h2>
+          <ol>
+            <li><a href="#sec-1">1. Welche Daten wir erfassen</a></li>
+            <li><a href="#sec-2">2. Zweck der Datennutzung</a></li>
+            <li><a href="#sec-3">3. Speicherung und Aufbewahrung</a></li>
+            <li><a href="#sec-4">4. Dritte und externe Übertragung</a></li>
+            <li><a href="#sec-5">5. Nutzung der Berechtigungen</a></li>
+            <li><a href="#sec-6">6. Wahlmöglichkeiten der Nutzer</a></li>
+            <li><a href="#sec-7">7. Änderungen dieser Richtlinie</a></li>
+            <li><a href="#sec-8">8. Kontakt</a></li>
+          </ol>
+        </aside>
+
+        <div class="policy-content">
+          <section id="sec-1" class="card policy-section">
+            <h2>1. Welche Daten wir erfassen</h2>
+                      <ul class="legal-list">
+              <li>
+                <strong>Einstellungsdaten</strong><br />
+                Erfasste Websites, Einstellung zur Einbeziehung von Subdomains, Anzeigemodus (immer sichtbar / 15 Sekunden alle 10 Minuten / ausgeblendet), angezeigter Inhalt (Nutzungszeit / verbleibende Zeit bis Ziel / verbleibende Zeit bis Limit), Zielminuten, Limitminuten, Spracheinstellung, Anzeige als Gesamtsumme aller Websites oder pro Website, Zählmodus (nur bei aktiver Nutzung / geöffneter Tab), Einstellung zur Zählung von YouTube-Hintergrundwiedergabe, Ein/Aus und Schwelle für Dauer-Nutzungswarnung, Ein/Aus und Startzeit für Nachtwarnung, Tages-Snooze-Erlaubnis und App-Modus (verwaltet / nur messen).
+              </li>
+              <li>
+                <strong>Nutzungszeitdaten</strong><br />
+                Sekunden pro Website und Tag, tägliche Gesamtnutzungszeit, Verlaufsstatistiken, Tagesprotokolle, Daten für 7-/30-Tage-Diagramme, Wochenranking und Vergleich zur Vorwoche, aggregierte Werte für Prognoseanzeigen sowie Messwerte für Warn- und Limitüberschreitungsprüfung.
+              </li>
+              <li>
+                <strong>Für die Erkennung erforderliche Browserdaten</strong><br />
+                URL der aktuellen Seite, aus der URL extrahierter Hostname, Tab-Informationen zur Bestimmung des aktiven Tabs, Sichtbarkeits- und Fokusstatus der Seite sowie Wiedergabestatus zur Erkennung von YouTube-Hintergrundwiedergabe.
+              </li>
+              <li>
+                <strong>Backup-Daten (optional)</strong><br />
+                JSON-Daten nur, wenn der Nutzer Export/Import ausdrücklich ausführt.
+              </li>
+            </ul>
+          </section>
+
+          <section id="sec-2" class="card policy-section">
+            <h2>2. Zweck der Datennutzung</h2>
+            <ul class="legal-list">
+              <li>Messung und Anzeige der Nutzungszeit pro Website oder gesamt.</li>
+              <li>Warnungen anzeigen und konfigurierte Limits anwenden.</li>
+              <li>Verlauf, Ranking, Grafiken und Prognosen bereitstellen.</li>
+              <li>Einstellungen speichern und Daten auf Nutzerwunsch wiederherstellen.</li>
+            </ul>
+          </section>
+
+          <section id="sec-3" class="card policy-section">
+            <h2>3. Speicherung und Aufbewahrung</h2>
+            <p>TimeRadar speichert Einstellungen und Nutzungsverlauf hauptsächlich lokal in <code>chrome.storage.local</code> auf dem Gerät des Nutzers. Ein Teil des kurzfristigen Laufzeitstatus kann zusätzlich vorübergehend in <code>chrome.storage.session</code> gespeichert werden. In den Einstellungen kann gewählt werden, ob der Verlauf vollständig oder nur für 90, 180 oder 365 Tage gespeichert wird. Beim Entfernen der Erweiterung werden lokale Daten in der Regel gelöscht.</p>
+          </section>
+
+          <section id="sec-4" class="card policy-section">
+            <h2>4. Dritte und externe Übertragung</h2>
+            <ul class="legal-list">
+              <li>TimeRadar verkauft keine Nutzungsdaten.</li>
+              <li>TimeRadar sendet keine unnötigen Daten an externe Dienste.</li>
+              <li>Daten werden nur offengelegt, wenn dies gesetzlich erforderlich ist.</li>
+            </ul>
+          </section>
+
+          <section id="sec-5" class="card policy-section">
+            <h2>5. Nutzung der Berechtigungen</h2>
+            <ul class="legal-list">
+              <li>Datenspeicherung (<span class="mono">storage</span>): Einstellungen, Nutzungsverlauf, Snooze-Zustände und ähnliche lokale Daten speichern</li>
+              <li>Prüfung des aktuellen Tabs (<span class="mono">tabs</span>): Aktiven Tab und Website-Abgleich ermitteln</li>
+              <li>Anzeigesteuerung auf der Seite (<span class="mono">scripting</span>): Skripte auf erlaubten Seiten einfügen</li>
+              <li>Zugriff auf Standardsites (<span class="mono">host_permissions</span>): Die Erweiterung auf youtube.com und x.com ausführen</li>
+              <li>Laufzeit-Zugriff für hinzugefügte Sites (<span class="mono">optional_host_permissions</span>): Nur dann eine Freigabe anfordern, wenn der Nutzer eine weitere Website hinzufügt</li>
+            </ul>
+          </section>
+
+          <section id="sec-6" class="card policy-section">
+            <h2>6. Wahlmöglichkeiten der Nutzer</h2>
+            <ul class="legal-list">
+              <li>Erfasste Websites hinzufügen/entfernen</li>
+              <li>Limits, Ziele, Modi und Sprache anpassen</li>
+              <li>Backup als JSON exportieren/importieren</li>
+              <li>Nutzung jederzeit durch Deinstallation beenden</li>
+            </ul>
+          </section>
+
+          <section id="sec-7" class="card policy-section">
+            <h2>7. Änderungen dieser Richtlinie</h2>
+            <p>Diese Richtlinie kann sich aufgrund von Rechts- oder Funktionsänderungen aktualisieren. Wichtige Änderungen werden auf dieser Seite und/oder in der Store-Beschreibung veröffentlicht.</p>
+          </section>
+
+          <section id="sec-8" class="card policy-section">
+            <h2>8. Kontakt</h2>
+            <p>Bitte nutze die in der Chrome-Web-Store-Seite hinterlegten Kontaktinformationen.</p>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© TimeRadar</p>
+      </div>
+    </footer>
+  </body>
+</html>
